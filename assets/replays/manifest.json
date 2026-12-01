@@ -1,0 +1,186 @@
+{
+  "schema": "twinrua.replays/v2",
+  "cases": [
+    {
+      "id": "twinpolicy-first-block",
+      "kind": "execution",
+      "title": "First block: grasp, carry, place, release",
+      "files": {
+        "video": {
+          "path": "twinpolicy-first-block/video.mp4",
+          "duration_s": 21.96
+        },
+        "poster": {
+          "path": "twinpolicy-first-block/poster.jpg"
+        }
+      },
+      "timing": {
+        "rgb_sim_time_at_video_start_s": 21.712
+      },
+      "stages": [
+        {
+          "phase_en": "approach",
+          "t_start_s": 0.0,
+          "t_end_s": 8.76
+        },
+        {
+          "phase_en": "descend",
+          "t_start_s": 8.76,
+          "t_end_s": 9.8
+        },
+        {
+          "phase_en": "close",
+          "t_start_s": 9.8,
+          "t_end_s": 14.72
+        },
+        {
+          "phase_en": "lift",
+          "t_start_s": 14.72,
+          "t_end_s": 15.2
+        },
+        {
+          "phase_en": "carry",
+          "t_start_s": 15.2,
+          "t_end_s": 16.72
+        },
+        {
+          "phase_en": "place (descend)",
+          "t_start_s": 16.72,
+          "t_end_s": 17.84
+        },
+        {
+          "phase_en": "release (open the gripper)",
+          "t_start_s": 17.84,
+          "t_end_s": 21.2
+        },
+        {
+          "phase_en": "dwell",
+          "t_start_s": 21.2,
+          "t_end_s": 21.44
+        },
+        {
+          "phase_en": "retreat the wrist",
+          "t_start_s": 21.44,
+          "t_end_s": 21.96
+        }
+      ],
+      "twin_snapshots": [
+        {
+          "t_video_s": 0.0,
+          "twin_snapshot_sim_time_s": 21.712
+        },
+        {
+          "t_video_s": 8.72,
+          "twin_snapshot_sim_time_s": 30.432
+        },
+        {
+          "t_video_s": 9.76,
+          "twin_snapshot_sim_time_s": 31.472
+        },
+        {
+          "t_video_s": 10.08,
+          "twin_snapshot_sim_time_s": 31.8
+        },
+        {
+          "t_video_s": 10.4,
+          "twin_snapshot_sim_time_s": 32.128
+        },
+        {
+          "t_video_s": 10.76,
+          "twin_snapshot_sim_time_s": 32.456
+        },
+        {
+          "t_video_s": 11.08,
+          "twin_snapshot_sim_time_s": 32.784
+        },
+        {
+          "t_video_s": 11.4,
+          "twin_snapshot_sim_time_s": 33.112
+        },
+        {
+          "t_video_s": 11.72,
+          "twin_snapshot_sim_time_s": 33.44
+        },
+        {
+          "t_video_s": 12.04,
+          "twin_snapshot_sim_time_s": 33.768
+        },
+        {
+          "t_video_s": 12.4,
+          "twin_snapshot_sim_time_s": 34.096
+        },
+        {
+          "t_video_s": 12.72,
+          "twin_snapshot_sim_time_s": 34.424
+        },
+        {
+          "t_video_s": 13.04,
+          "twin_snapshot_sim_time_s": 34.752
+        },
+        {
+          "t_video_s": 13.36,
+          "twin_snapshot_sim_time_s": 35.08
+        },
+        {
+          "t_video_s": 13.68,
+          "twin_snapshot_sim_time_s": 35.408
+        },
+        {
+          "t_video_s": 14.04,
+          "twin_snapshot_sim_time_s": 35.736
+        },
+        {
+          "t_video_s": 14.36,
+          "twin_snapshot_sim_time_s": 36.064
+        },
+        {
+          "t_video_s": 14.68,
+          "twin_snapshot_sim_time_s": 36.392
+        },
+        {
+          "t_video_s": 15.16,
+          "twin_snapshot_sim_time_s": 36.88
+        },
+        {
+          "t_video_s": 16.68,
+          "twin_snapshot_sim_time_s": 38.404
+        },
+        {
+          "t_video_s": 17.8,
+          "twin_snapshot_sim_time_s": 39.528
+        },
+        {
+          "t_video_s": 21.16,
+          "twin_snapshot_sim_time_s": 42.888
+        },
+        {
+          "t_video_s": 21.4,
+          "twin_snapshot_sim_time_s": 43.128
+        },
+        {
+          "t_video_s": 21.88,
+          "twin_snapshot_sim_time_s": 43.608
+        }
+      ],
+      "caveats": {
+        "display_label": "Simulation RGB · first of three blocks placed; the full task did not pass · objects and target named in advance · SAM2-initialised contours · earlier method version"
+      }
+    },
+    {
+      "id": "loop-crown",
+      "kind": "fit",
+      "title": "Carry-loop crown of a pink bottle, refitted from one wrist view",
+      "files": {
+        "fit": {
+          "path": "loop-crown/fit.json"
+        },
+        "glb": {
+          "path": "loop-crown/scene.glb"
+        }
+      },
+      "caveats": {
+        "display_label": "Simulation RGB · one view, visible arc only · agent-drawn contour · 71×19 px scoring window · no robot motion"
+      }
+    }
+  ]
+}

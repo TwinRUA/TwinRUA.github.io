@@ -1,0 +1,15 @@
+.pl-svg .pl-row-box,.pl-svg .pl-badge-dot,.pl-svg .pl-code-hl,.pl-svg [data-pl="block-box"],.pl-svg [data-pl="files"] rect{transition:fill .25s,stroke .25s,stroke-width .25s,opacity .25s}
+.pl-svg .pl-row.on .pl-row-box{fill:#fff8e2;stroke:#a78f45;stroke-width:1.8}
+.pl-svg .pl-row.bad .pl-row-box{fill:var(--peach-tint);stroke:var(--peach-deep);stroke-width:1.8}
+.pl-svg .pl-badge.on .pl-badge-dot{fill:var(--lavender);stroke-width:2}
+.pl-svg .pl-badge.on{animation:pl-pulse 1.2s ease-in-out infinite}
+.pl-svg .pl-code.on .pl-code-hl{opacity:1}
+.pl-svg [data-pl="block-box"].pl-flash-on{stroke:var(--fig-green);stroke-width:2}
+.pl-svg [data-pl="files"].pl-flash-on rect:last-of-type{fill:var(--mint-tint)}
+.pl-svg .pl-tpl.pl-pick rect{stroke-width:2}
+.pl-svg .pl-running{fill:var(--fig-green)}
+.pl-svg .pl-refused{opacity:0;transition:opacity .3s}
+.pl-svg .pl-refused.show{opacity:1}
+.pl-svg .pl-packet{pointer-events:none}
+@keyframes pl-pulse{0%,100%{opacity:1}50%{opacity:.62}}
+@media (prefers-reduced-motion:reduce){.pl-svg .pl-badge.on{animation:none}}

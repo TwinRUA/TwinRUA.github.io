@@ -1,0 +1,5 @@
+.bg-svg text{transition:fill .25s}
+.bg-svg [data-k=fallback-note].bg-hot text{fill:#a5583f}
+.bg-svg [data-k^=flag-],.bg-svg [data-k^=leg-]{transition:opacity .3s}
+.fig-steps.bg-scn button{white-space:nowrap}
+@media(max-width:640px){.fig-steps.bg-scn{flex-basis:100%}}

@@ -1,0 +1,29 @@
+.paper .hero-banner{position:relative;overflow:hidden;display:flex;align-items:center;gap:36px;margin:6px 0 0;padding:40px 44px 38px;
+ background:#010300;color:#f3f1ea;border:2px solid #3e3c48;border-radius:18px;text-align:left;box-shadow:0 4px 0 #d9d4e4}
+.paper .hero-banner .hero-stars{position:absolute;left:0;top:0;width:1600px;height:1200px;max-width:none;display:block;pointer-events:none}
+.paper .hero-banner .hero-copy{position:relative;flex:1 1 460px;min-width:0}
+.paper .hero-banner .hero-mascot{position:relative;flex:0 0 auto;display:block;width:256px;height:256px;margin-left:auto;image-rendering:pixelated}
+.paper .hero-banner .paper-index{color:#8db9aa;text-align:left}
+.paper .hero-banner h1{color:#f3f1ea;text-align:left}
+.paper .hero-banner h1>span{color:#b8d9cf}
+.paper .hero-banner .intro{color:#cfccd9;text-align:left;margin-left:0;margin-right:0}
+.paper .hero-banner .hero-links,.paper .hero-banner .hero-actions{justify-content:flex-start}
+.paper .hero-banner .button{color:#f3f1ea;border-color:#6d6a78;background:transparent}
+.paper .hero-banner .button small{color:#a9a6b3}
+.paper .hero-banner .button.filled{background:#f3f1ea;color:#010300;border-color:#f3f1ea}
+.paper .hero-banner .text-link{color:#f3f1ea}
+.paper .hero-banner a:focus-visible,.paper .hero-banner .button:focus-visible{outline:2px solid #b8d9cf;outline-offset:3px}
+.hero-stars .tw{animation:hero-twinkle 2.6s steps(2) infinite}
+.hero-stars .tw:nth-child(3n){animation-duration:3.4s}.hero-stars .tw:nth-child(4n){animation-delay:-1.3s}
+@keyframes hero-twinkle{0%{opacity:1}100%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.hero-stars .tw{animation:none}}
+@media (max-width:820px){
+ .paper .hero-banner{flex-direction:column;align-items:stretch;gap:18px;padding:28px 22px 26px}
+ .paper .hero-banner .hero-mascot{order:-1;width:192px;height:192px;margin:0 auto}
+}
+.paper .hero-banner x-px.px-hero,.paper .hero-banner x-px.px-tagline{justify-content:flex-start}
+.paper .hero-banner .paper-index{margin-bottom:14px}
+.paper .hero-banner h1{margin:0 0 6px}
+@media (max-width:820px){.paper .hero-banner x-px.px-hero,.paper .hero-banner x-px.px-tagline{justify-content:center}
+ .paper .hero-banner .paper-index,.paper .hero-banner h1,.paper .hero-banner .intro{text-align:center}
+ .paper .hero-banner .hero-links,.paper .hero-banner .hero-actions{justify-content:center}}
